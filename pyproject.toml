@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cutout-studio"
+version = "0.3.0"
+description = "A 2D cut-out character rigging, animation, and episode production studio."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+  "PyQt6>=6.6",
+  "Pillow>=10.0",
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "imageio>=2.34",
+  "imageio-ffmpeg>=0.4.9",
+]
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.3"]
+
+[tool.setuptools]
+py-modules = [
+  "audio_editor", "audio_engine", "audio_processing", "baker", "baker_dialog",
+  "canvas", "episode_graph", "episode_line_editor", "episode_models",
+  "episode_preview", "episode_studio", "exporter", "i18n", "image_utils",
+  "joint_splitter", "library", "main", "models", "paths", "project_recovery", "scene_editor",
+  "timeline", "ui_helpers", "undo_commands", "workshop", "workshop_ui",
+]
+
+[tool.setuptools.data-files]
+locales = ["locales/en.json", "locales/tr.json"]

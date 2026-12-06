@@ -8,7 +8,7 @@ from pathlib import Path
 
 def resource_path(relative_path: str | os.PathLike[str]) -> Path:
     """Resolve a bundled read-only resource in source and frozen builds."""
-    bundle_root = Path(__file__).resolve().parent
+    bundle_root = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
     return (bundle_root / relative_path).resolve()
 
 
