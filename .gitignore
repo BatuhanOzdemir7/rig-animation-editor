@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.spec
+.cutout-studio/
+characters/*
+!characters/.gitkeep
+audio_assets/*.wav
+scene_assets/
+*_assets/
+projects/*
+!projects/.gitkeep
+*.mp4
+*.gif
